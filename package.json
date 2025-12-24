@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@ethereumjs/rlp": "^10.1.0",
+    "@ethereumjs/trie": "^6.2.1",
+    "keccak": "^3.0.4"
+  }
+}
